@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito | MuebleporMueble.com</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; background-color: #F9F3EF; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="text-[#4A2C2A]">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center px-8 py-4 bg-white shadow-md">
+    <h1 class="text-2xl font-bold text-[#B23A20]">
+      <a href="../index.html">MuebleporMueble<span class="text-[#E25822]">.com</span></a>
+    </h1>
+    <nav class="space-x-6">
+      <a href="../index.html" class="hover:text-[#B23A20] font-medium">Inicio</a>
+      <a href="productos.html" class="hover:text-[#B23A20] font-medium">Productos</a>
+      <a href="carrito.html" class="hover:text-[#B23A20] font-medium">Carrito</a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO -->
+<main class="px-8 py-12 max-w-4xl mx-auto">
+  <h2 class="text-3xl font-semibold text-[#B23A20] mb-8 text-center">Tu Carrito</h2>
+  <div id="carritoContainer"></div>
+  <div id="totalContainer" class="text-right text-2xl font-bold mt-6"></div>
+  <div class="flex justify-end mt-4">
+    <button id="btnComprar" class="bg-[#B23A20] hover:bg-[#E25822] text-white font-bold py-2 px-6 rounded">
+      Finalizar Compra
+    </button>
+  </div>
+</main>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-[#B23A20] text-white text-center py-6 mt-16">
+    <p>&copy; 2025 MuebleporMueble.com — Todos los derechos reservados</p>
+  </footer>
+
+  <script type="module" src="../js/carrito.js"></script>
+  <script type="module" src="../js/checkout.js"></script>
+
+</body>
+</html>

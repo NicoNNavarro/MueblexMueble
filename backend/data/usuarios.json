@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Walter",
+    "email": "walter@mail.com",
+    "password": "1234"
+  },
+  {
+    "id": 2,
+    "nombre": "Lucia",
+    "email": "lucia@mail.com",
+    "password": "abcd"
+  },
+  {
+    "id": 3,
+    "nombre": "Nicolas",
+    "email": "nico@mail.com",
+    "password": "1234"
+  },
+  {
+    "id": 4,
+    "nombre": "Marta",
+    "email": "marta@mail.com",
+    "password": "12345"
+  }
+]

@@ -1,0 +1,16 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de bloqueo de dependencias
+package-lock.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+npm-debug.log
+yarn-error.log
+
+
+.env

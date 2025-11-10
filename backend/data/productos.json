@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sofá Torino 3 Cuerpos",
+    "categoria": "Living y Comedor",
+    "precio": 259000,
+    "imagen": "/img/sofa_torino.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Mesa de Comedor Roble",
+    "categoria": "Living y Comedor",
+    "precio": 199000,
+    "imagen": "/img/mesa_roble.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Silla Nórdica Blanca",
+    "categoria": "Living y Comedor",
+    "precio": 59000,
+    "imagen": "/img/silla_nordica.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Cama Queen Oslo",
+    "categoria": "Dormitorio",
+    "precio": 289000,
+    "imagen": "/img/cama_oslo.jpeg"
+  },
+  {
+    "id": 5,
+    "nombre": "Mesa de Noche Urban",
+    "categoria": "Dormitorio",
+    "precio": 87000,
+    "imagen": "/img/mesa_noche_urban.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Placard 3 Puertas Lyon",
+    "categoria": "Dormitorio",
+    "precio": 312000,
+    "imagen": "/img/placard_lyon.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Escritorio Minimal Roble",
+    "categoria": "Oficina y Estudio",
+    "precio": 159000,
+    "imagen": "/img/escritorio_minimal.jpeg"
+  },
+  {
+    "id": 8,
+    "nombre": "Silla Ergonómica Negra",
+    "categoria": "Oficina y Estudio",
+    "precio": 99000,
+    "imagen": "/img/silla_ergonomica.jpeg"
+  },
+  {
+    "id": 9,
+    "nombre": "Biblioteca Abierta Oslo",
+    "categoria": "Oficina y Estudio",
+    "precio": 138000,
+    "imagen": "/img/biblioteca_oslo.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Lámpara Vintage Cobre",
+    "categoria": "Decoración",
+    "precio": 49000,
+    "imagen": "/img/lampara_vintage.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "Espejo Redondo Minimal",
+    "categoria": "Decoración",
+    "precio": 74000,
+    "imagen": "/img/espejo_minimal.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Alfombra Tejida Beige",
+    "categoria": "Decoración",
+    "precio": 59000,
+    "imagen": "/img/alfombra_beige.jpg"
+  }
+]
+
