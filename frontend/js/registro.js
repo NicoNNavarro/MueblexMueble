@@ -18,36 +18,27 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     try {
-      // Verificar si ya existe ese usuario
-      const resUsuarios = await fetch("http://localhost:3000/usuarios");
-      const usuarios = await resUsuarios.json();
-      const existe = usuarios.some((u) => u.email === email);
-
-      if (existe) {
-        alert("Ese email ya está registrado");
-        return;
-      }
-
-      // Crear el nuevo usuario
-      const nuevoUsuario = { nombre, email, password };
-
-      // 🔹 Enviar al backend (POST)
+      // Enviar el nuevo usuario al backend
       const res = await fetch("http://localhost:3000/usuarios", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(nuevoUsuario),
+        body: JSON.stringify({ nombre, email, password }),
       });
 
-      if (res.ok) {
-        alert("Usuario registrado con éxito");
-        window.location.href = "./login.html";
-      } else {
-        alert("Error al registrar usuario");
+      const data = await res.json();
+
+      if (!res.ok) {
+        alert(data.message || "Error al registrar usuario");
+        return;
       }
+
+      // Registro exitoso
+      alert("Usuario registrado con éxito");
+      window.location.href = "./login.html";
+
     } catch (error) {
       console.error("Error en el registro:", error);
       alert("Hubo un problema al registrar el usuario.");
     }
   });
 });
-

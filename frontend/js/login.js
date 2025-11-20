@@ -1,9 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const formLogin = document.getElementById("loginForm");
-  if (!formLogin) {
-    console.error("No se encontró el formulario #loginForm en el DOM.");
-    return;
-  }
+
+  if (!formLogin) return;
 
   formLogin.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -12,26 +10,76 @@ document.addEventListener("DOMContentLoaded", () => {
     const password = document.getElementById("password").value.trim();
 
     try {
-      // 🔹 Pedimos los usuarios al backend
-      const res = await fetch("http://localhost:3000/usuarios");
-      if (!res.ok) throw new Error("Error al obtener los usuarios");
-      const usuarios = await res.json();
+      const res = await fetch("http://localhost:3000/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, password }),
+      });
 
-      // Buscar usuario que coincida
-      const usuarioEncontrado = usuarios.find(
-        (u) => u.email === email && u.password === password
-      );
+      const data = await res.json();
 
-      if (usuarioEncontrado) {
-        localStorage.setItem("usuarioActivo", JSON.stringify(usuarioEncontrado));
-        alert(`Bienvenido ${usuarioEncontrado.nombre}`);
-        window.location.href = "../index.html";
-      } else {
-        alert("Email o contraseña incorrectos");
+      if (!res.ok) {
+        return Swal.fire({
+          icon: "error",
+          title: "Error al iniciar sesión",
+          text: data.message || "Credenciales incorrectas",
+          confirmButtonColor: "#B23A20"
+        });
       }
-    } catch (error) {
-      console.error("Error en el login:", error);
-      alert("Hubo un problema al iniciar sesión.");
+
+      // Guardamos token y usuario
+      localStorage.setItem("token", data.token);
+      localStorage.setItem("usuarioActivo", JSON.stringify(data.usuario));
+
+      // 🔥 SWEET ALERT DE BIENVENIDA ELEGANTE
+      Swal.fire({
+        icon: "success",
+        title: `¡Bienvenido, ${data.usuario.nombre}!`,
+        text: "Nos alegra verte de nuevo ❤️",
+        confirmButtonColor: "#B23A20",
+        background: "#FFF7F3",
+        color: "#4A2C2A"
+      }).then(() => {
+        window.location.href = "../index.html";
+      });
+
+    } catch (err) {
+      console.error(err);
+      Swal.fire({
+        icon: "error",
+        title: "Error inesperado",
+        text: "Ocurrió un problema al iniciar sesión.",
+        confirmButtonColor: "#B23A20"
+      });
     }
   });
 });
+
+
+// =======================================================
+//  🔥 Validación automática del token
+// =======================================================
+(async () => {
+  const token = localStorage.getItem("token");
+  if (!token) return;
+
+  try {
+    const res = await fetch("http://localhost:3000/login/validar-token", {
+      headers: {
+        "Authorization": "Bearer " + token
+      }
+    });
+
+    if (!res.ok) {
+      console.warn("Token inválido — eliminando datos");
+      localStorage.removeItem("token");
+      localStorage.removeItem("usuarioActivo");
+      return;
+    }
+
+    console.log("Token válido ✔️");
+
+  } catch (err) {
+    console.error("Error validando token:", err);
+  }
+})();

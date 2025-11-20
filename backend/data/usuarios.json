@@ -1,26 +1,14 @@
 [
   {
     "id": 1,
-    "nombre": "Walter",
-    "email": "walter@mail.com",
-    "password": "1234"
+    "nombre": "nico",
+    "email": "nico@mail.com",
+    "password": "$2b$10$lzxU.AlW5.1KLyqFruc6xOu7WUeBkgBTvrB2R1sh5anWLokrZRgnW"
   },
   {
     "id": 2,
-    "nombre": "Lucia",
-    "email": "lucia@mail.com",
-    "password": "abcd"
-  },
-  {
-    "id": 3,
-    "nombre": "Nicolas",
-    "email": "nico@mail.com",
-    "password": "1234"
-  },
-  {
-    "id": 4,
-    "nombre": "Marta",
-    "email": "marta@mail.com",
-    "password": "12345"
+    "nombre": "walter",
+    "email": "walter@mail.com",
+    "password": "$2b$10$bfaQ1YH2wtKFckBC7K4t8eTjoskMd7bYTG4ZlCC3a5AfREVe4gNpW"
   }
 ]

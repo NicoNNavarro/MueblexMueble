@@ -30,5 +30,69 @@
       }
     ],
     "total": 345000
+  },
+  {
+    "id": 2,
+    "usuarioId": 1,
+    "fecha": "2025-11-20T20:59:06.034Z",
+    "productos": [
+      {
+        "id": 2,
+        "nombre": "Mesa de Comedor Roble",
+        "categoria": "Living y Comedor",
+        "precio": 199000,
+        "imagen": "/img/mesa_roble.jpg",
+        "cantidad": 1
+      },
+      {
+        "id": 3,
+        "nombre": "Silla Nórdica Blanca",
+        "categoria": "Living y Comedor",
+        "precio": 59000,
+        "imagen": "/img/silla_nordica.jpg",
+        "cantidad": 1
+      }
+    ],
+    "total": 258000
+  },
+  {
+    "id": 3,
+    "usuarioId": 1,
+    "fecha": "2025-11-20T21:21:13.888Z",
+    "productos": [
+      {
+        "id": 2,
+        "nombre": "Mesa de Comedor Roble",
+        "categoria": "Living y Comedor",
+        "precio": 199000,
+        "imagen": "/img/mesa_roble.jpg",
+        "cantidad": 1
+      }
+    ],
+    "total": 199000
+  },
+  {
+    "id": 4,
+    "usuarioId": 1,
+    "fecha": "2025-11-20T21:22:21.028Z",
+    "productos": [
+      {
+        "id": 2,
+        "nombre": "Mesa de Comedor Roble",
+        "categoria": "Living y Comedor",
+        "precio": 199000,
+        "imagen": "/img/mesa_roble.jpg",
+        "cantidad": 1
+      },
+      {
+        "id": 3,
+        "nombre": "Silla Nórdica Blanca",
+        "categoria": "Living y Comedor",
+        "precio": 59000,
+        "imagen": "/img/silla_nordica.jpg",
+        "cantidad": 1
+      }
+    ],
+    "total": 258000
   }
 ]
